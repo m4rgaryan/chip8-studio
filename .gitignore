@@ -1,0 +1,60 @@
+# --- Build output (matches the top-level build/ and the stray chip8-qt/build/) ---
+build/
+build-*/
+cmake-build-*/
+out/
+
+# --- CMake generated files (in case of an in-source build) ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+Testing/
+_deps/
+
+# --- Qt autogen / generated files ---
+*_autogen/
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+
+# --- Qt Creator (per-user settings, contain absolute local paths) ---
+.qtcreator/
+*.user
+*.user.*
+*.autosave
+*.pro.user*
+CMakeLists.txt.user*
+
+# --- clangd / language-server caches ---
+.cache/
+.clangd/
+.qtc_clangd/
+
+# --- Compiled objects and binaries ---
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.d
+chip8-qt/chip8-qt
+
+# --- Other IDEs / editors ---
+.vscode/
+.idea/
+.vs/
+*.swp
+*~
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
