@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/audio">
+        <file alias="beep.wav">assets/beep.wav</file>
+    </qresource>
+</RCC>

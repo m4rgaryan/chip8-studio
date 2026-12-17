@@ -1,0 +1,40 @@
+#include "instructions_registry.h"
+
+const Instruction REGISTRY[] = {
+    {0xFFFF, 0x00E0, chip8_instruction_clear_display},
+    {0xFFFF, 0x00EE, chip8_instruction_return},
+    {0xF000, 0x1000, chip8_instruction_jump_immediate},
+    {0xF000, 0x2000, chip8_instruction_call_subroutine},
+    {0xF000, 0x3000, chip8_instruction_skip_equal_immediate},
+    {0xF000, 0x4000, chip8_instruction_skip_not_equal_immediate},
+    {0xF00F, 0x5000, chip8_instruction_skip_equal},
+    {0xF000, 0x6000, chip8_instruction_write_immediate},
+    {0xF000, 0x7000, chip8_instruction_add_immediate},
+    {0xF00F, 0x8000, chip8_instruction_write},
+    {0xF00F, 0x8001, chip8_instruction_bitwise_or},
+    {0xF00F, 0x8002, chip8_instruction_bitwise_and},
+    {0xF00F, 0x8003, chip8_instruction_bitwise_xor},
+    {0xF00F, 0x8004, chip8_instruction_add},
+    {0xF00F, 0x8005, chip8_instruction_subtract},
+    {0xF00F, 0x8006, chip8_instruction_shift_right},
+    {0xF00F, 0x8007, chip8_instruction_subtract_reverse},
+    {0xF00F, 0x800E, chip8_instruction_shift_left},
+    {0xF00F, 0x9000, chip8_instruction_skip_not_equal},
+    {0xF000, 0xA000, chip8_instruction_set_ir_immediate},
+    {0xF000, 0xB000, chip8_instruction_jump},
+    {0xF000, 0xC000, chip8_instruction_random},
+    {0xF000, 0xD000, chip8_instruction_draw_sprite},
+    {0xF0FF, 0xE09E, chip8_instruction_key_pressed},
+    {0xF0FF, 0xE0A1, chip8_instruction_key_not_pressed},
+    {0xF0FF, 0xF007, chip8_instruction_read_delay_timer},
+    {0xF0FF, 0xF00A, chip8_instruction_wait_for_keypress},
+    {0xF0FF, 0xF015, chip8_instruction_set_delay_timer},
+    {0xF0FF, 0xF018, chip8_instruction_set_sound_timer},
+    {0xF0FF, 0xF01E, chip8_instruction_add_to_index},
+    {0xF0FF, 0xF029, chip8_instruction_font_address},
+    {0xF0FF, 0xF033, chip8_instruction_store_bcd},
+    {0xF0FF, 0xF055, chip8_instruction_store_registers},
+    {0xF0FF, 0xF065, chip8_instruction_load_registers}
+};
+
+const size_t registry_length = sizeof(REGISTRY) / sizeof(REGISTRY[0]);
